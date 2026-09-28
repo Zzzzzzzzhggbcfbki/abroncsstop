@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // A Vercel képoptimalizálási keret elfogyott (402), ezért a képek közvetlenül mennek ki.
+  images: { unoptimized: true },
   turbopack: { root: __dirname },
   // Az ikoncsomag több ezer ikont exportál; enélkül a kliensoldali köteg
   // fölöslegesen nagyra hízik.
